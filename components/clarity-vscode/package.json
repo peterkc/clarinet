@@ -246,7 +246,7 @@
   "devDependencies": {
     "@eslint/eslintrc": "^3.1.0",
     "@eslint/js": "^9.13.0",
-    "@swc/cli": "^0.7.5",
+    "@swc/cli": "^0.8.1",
     "@swc/core": "^1.7.40",
     "@types/chai": "^5.0.0",
     "@types/mocha": "^10.0.0",
@@ -266,7 +266,7 @@
     "rimraf": "^6.0.1",
     "swc-loader": "^0.2.3",
     "typescript": "^5.0.2",
-    "webpack": "^5.76.0",
+    "webpack": "^5.105.4",
     "webpack-cli": "^6.0.1"
   }
 }
