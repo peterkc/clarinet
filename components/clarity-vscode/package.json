@@ -266,7 +266,7 @@
     "rimraf": "^6.0.1",
     "swc-loader": "^0.2.3",
     "typescript": "^5.0.2",
-    "webpack": "^5.76.0",
+    "webpack": "^5.107.2",
     "webpack-cli": "^6.0.1"
   }
 }
